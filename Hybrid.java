@@ -92,10 +92,12 @@ public class Hybrid {
                         datasetIndex, targetDatasets.size(), datasetFile.getName(), cloudletLengths.length);
 
                 // Simulasi 1: Hybrid Min-Min + GA
-                MetricsResult minMinGaResult = runSimulation("Hybrid Min-Min + GA", cloudletLengths, vmMips, dynamicSeed);
+                MetricsResult minMinGaResult = runSimulation("Hybrid Min-Min + GA", cloudletLengths, vmMips, dynamicSeed,
+                        new File(resultsDir, "schedules/" + taskCount + "_GA.csv"));
 
                 // Simulasi 2: Hybrid Max-Min + ACO
-                MetricsResult maxMinAcoResult = runSimulation("Hybrid Max-Min + ACO", cloudletLengths, vmMips, dynamicSeed);
+                MetricsResult maxMinAcoResult = runSimulation("Hybrid Max-Min + ACO", cloudletLengths, vmMips, dynamicSeed,
+                        new File(resultsDir, "schedules/" + taskCount + "_ACO.csv"));
 
                 // Catat ke CSV
                 writeCsvRow(csvWriter, datasetFile.getName(), taskCount, minMinGaResult);
@@ -249,7 +251,7 @@ public class Hybrid {
         return mips;
     }
 
-    private static MetricsResult runSimulation(String algorithmName, long[] cloudletLengths, int[] vmMips, long seed) {
+    private static MetricsResult runSimulation(String algorithmName, long[] cloudletLengths, int[] vmMips, long seed, File scheduleFile) {
         try {
             int numUser = 1;
             Calendar calendar = Calendar.getInstance();
@@ -301,6 +303,15 @@ public class Hybrid {
             // Terapkan hasil pemetaan ke CloudSim Broker
             for (int i = 0; i < numTasks; i++) {
                 broker.bindCloudletToVm(cloudletList.get(i).getCloudletId(), vmList.get(bestMapping[i]).getId());
+            }
+
+            // Simpan jadwal agar bisa dieksekusi nyata di Kubernetes (k8s/run_real.py)
+            scheduleFile.getParentFile().mkdirs();
+            try (PrintWriter pw = new PrintWriter(new FileWriter(scheduleFile, false))) {
+                pw.println("task,vm,mips,length_mi");
+                for (int i = 0; i < numTasks; i++) {
+                    pw.printf("%d,%d,%d,%d%n", i, bestMapping[i], vmMips[bestMapping[i]], cloudletLengths[i]);
+                }
             }
 
             // Jalankan simulasi CloudSim

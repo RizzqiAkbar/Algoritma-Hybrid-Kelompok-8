@@ -95,29 +95,31 @@ Hasil eksekusi batch aktual dari berkas [`Results/ringkasan_simulasi.txt`](Resul
 
 | N Tasks | Makespan GA | Makespan ACO ★ | Selisih Makespan | DoI GA | DoI ACO ★ | Util GA (%) | Util ACO ★ (%) | Cost (GA / ACO) | Algo Time (GA / ACO) |
 |:-------:|:-----------:|:--------------:|:----------------:|:------:|:---------:|:-----------:|:--------------:|:---------------:|:--------------------:|
-| **100** | 899,7 s | **852,8 s** | -46,9 s | 0,160 | **0,027** | 93,1% | **98,9%** | \$25.131 / \$25.297 | 19,6 ms / 60,9 ms |
-| **200** | 1.704,7 s | **1.605,2 s** | -99,5 s | 0,271 | **0,011** | 94,3% | **99,6%** | \$48.221 / \$47.953 | 28,2 ms / 88,6 ms |
-| **300** | 2.299,2 s | **2.248,1 s** | -51,1 s | 0,069 | **0,003** | 97,7% | **99,8%** | \$67.367 / \$67.336 | 26,3 ms / 130,2 ms |
-| **400** | 4.406,1 s | **4.154,9 s** | -251,1 s | 0,207 | **0,007** | 94,3% | **99,8%** | \$124.682 / \$124.396 | 31,5 ms / 152,4 ms |
-| **500** | 4.375,9 s | **4.199,2 s** | -176,8 s | 0,092 | **0,005** | 95,8% | **99,8%** | \$125.812 / \$125.741 | 36,9 ms / 170,9 ms |
-| **600** | 5.623,5 s | **5.493,2 s** | -130,3 s | 0,135 | **0,003** | 96,8% | **99,9%** | \$163.310 / \$164.640 | 45,3 ms / 207,5 ms |
-| **700** | 6.782,1 s | **6.485,2 s** | -296,9 s | 0,186 | **0,004** | 94,8% | **99,9%** | \$192.795 / \$194.383 | 53,3 ms / 246,8 ms |
-| **800** | 6.609,1 s | **6.389,1 s** | -220,0 s | 0,239 | **0,002** | 93,7% | **99,9%** | \$185.812 / \$191.522 | 64,6 ms / 280,0 ms |
-| **900** | 9.299,7 s | **8.898,3 s** | -401,5 s | 0,180 | **0,003** | 94,4% | **99,9%** | \$263.342 / \$266.631 | 68,7 ms / 314,7 ms |
-| **1000** | 7.638,4 s | **7.412,9 s** | -225,5 s | 0,105 | **0,003** | 96,0% | **99,9%** | \$219.898 / \$222.191 | 92,5 ms / 354,0 ms |
+| **100** | 806,7 s | **754,9 s** | -51,8 s | 0,611 | **0,014** | 89,6% | **99,3%** | \$21.675 / \$22.499 | 22,1 ms / 53,6 ms |
+| **200** | 1.863,4 s | **1.763,7 s** | -99,7 s | 0,448 | **0,013** | 90,6% | **99,5%** | \$50.671 / \$52.621 | 21,1 ms / 75,5 ms |
+| **300** | 2.913,8 s | **2.773,0 s** | -140,8 s | 0,119 | **0,009** | 94,7% | **99,7%** | \$82.817 / \$82.908 | 21,9 ms / 132,1 ms |
+| **400** | 3.459,8 s | **3.350,5 s** | -109,2 s | 0,207 | **0,006** | 95,3% | **99,8%** | \$98.877 / \$100.359 | 21,8 ms / 255,7 ms |
+| **500** | 4.136,4 s | **3.943,0 s** | -193,4 s | 0,170 | **0,002** | 95,3% | **99,9%** | \$118.233 / \$118.188 | 27,0 ms / 218,5 ms |
+| **600** | 6.039,4 s | **5.888,4 s** | -151,0 s | 0,214 | **0,005** | 94,7% | **99,8%** | \$171.538 / \$176.289 | 31,5 ms / 194,1 ms |
+| **700** | 6.292,5 s | **6.037,5 s** | -255,1 s | 0,111 | **0,001** | 96,2% | **99,9%** | \$181.644 / \$181.021 | 51,4 ms / 245,8 ms |
+| **800** | 7.031,1 s | **6.829,6 s** | -201,5 s | 0,070 | **0,002** | 97,0% | **99,9%** | \$204.572 / \$204.675 | 41,8 ms / 281,6 ms |
+| **900** | 8.881,8 s | **8.579,9 s** | -301,9 s | 0,138 | **0,002** | 95,8% | **99,9%** | \$255.364 / \$257.189 | 46,2 ms / 305,6 ms |
+| **1000** | 10.272,2 s | **9.979,7 s** | -292,5 s | 0,130 | **0,002** | 96,6% | **99,9%** | \$297.739 / \$299.124 | 57,5 ms / 359,3 ms |
 
 ---
 
 ## 📈 Kesimpulan Analisis
 
 1. **Efisiensi Waktu (Makespan):**
-   **Hybrid Max-Min + ACO** unggul di seluruh 10 skenario dataset, menghasilkan waktu penyelesaian total yang lebih singkat dibanding Min-Min + GA (penghematan mencapai 401,5 detik pada skala 900 task).
+   **Hybrid Max-Min + ACO** unggul di seluruh 10 skenario dataset, menghasilkan waktu penyelesaian total yang lebih singkat dibanding Min-Min + GA (penghematan mencapai 301,9 detik pada skala 900 task).
 2. **Keseimbangan Beban (Degree of Imbalance):**
-   ACO menghasilkan nilai DoI yang sangat mendekati 0 (**0,002 – 0,027**), membuktikan persebaran beban kerja yang merata di seluruh kapasitas VM.
+   ACO menghasilkan nilai DoI yang sangat mendekati 0 (**0,001 – 0,014**), membuktikan persebaran beban kerja yang merata di seluruh kapasitas VM.
 3. **Pemanfaatan Resource (Utilization):**
-   Tingkat utilisasi VM pada ACO mencapai **98,9% – 99,9%**, jauh lebih optimal dibanding GA (**93,1% – 97,7%**).
+   Tingkat utilisasi VM pada ACO mencapai **99,3% – 99,9%**, jauh lebih optimal dibanding GA (**89,6% – 97,0%**).
 4. **Waktu Komputasi Algoritma:**
-   Min-Min + GA memiliki waktu eksekusi algoritma lebih cepat (19,6 – 92,5 ms) dibandingkan ACO (60,9 – 354,0 ms). Namun, perbedaan waktu komputasi algoritma yang hanya sekitar ratusan milidetik ini terbayar lunas dengan efisiensi makespan cloud hingga ratusan detik.
+   Min-Min + GA memiliki waktu eksekusi algoritma lebih cepat (21,1 – 57,5 ms) dibandingkan ACO (53,6 – 359,3 ms). Namun, perbedaan waktu komputasi algoritma yang hanya sekitar ratusan milidetik ini terbayar lunas dengan efisiensi makespan cloud hingga ratusan detik.
+5. **Validasi Eksekusi Nyata (Kubernetes):**
+   Saat jadwal yang sama dieksekusi nyata di k3s, makespan **20–35% lebih lama** dari prediksi CloudSim (CPU throttling, perebutan core fisik, jitter OS). Keunggulan ACO menyempit: lebih cepat di **6 dari 10** dataset dengan selisih umumnya 2–6%. Jadwal ACO yang nyaris seimbang sempurna (DoI ≈ 0,002) menyebabkan semua VM selesai hampir bersamaan, sehingga perlambatan acak pada satu VM langsung memperpanjang makespan. Hasil ini berasal dari 1 kali run; perlu pengulangan untuk uji signifikansi. Rincian di bagian [Eksekusi Real-World di Kubernetes](#️-eksekusi-real-world-di-kubernetes).
 
 ---
 
@@ -144,3 +146,63 @@ mvn -q exec:java "-Dexec.args=Datasets/GoCJ_Dataset_500.json"
 # Menjalankan untuk dataset 100 task:
 mvn -q exec:java "-Dexec.args=Datasets/GoCJ_Dataset_100.json"
 ```
+
+> CloudSim 3.0.3 tidak tersedia di Maven Central. Jika `mvn` gagal me-resolve dependency, pasang jar lokal sekali:
+> `mvn install:install-file -Dfile=lib/cloudsim-3.0.3.jar -DgroupId=org.cloudbus.cloudsim -DartifactId=cloudsim -Dversion=3.0.3 -Dpackaging=jar`
+
+---
+
+## ☸️ Eksekusi Real-World di Kubernetes
+
+Selain disimulasikan di CloudSim, jadwal hasil kedua algoritma dieksekusi **nyata** di cluster Kubernetes (k3s, berjalan native di host):
+
+| CloudSim | Kubernetes |
+|---|---|
+| VM 500–2500 MIPS | Pod `vm-<i>` dengan CPU limit sebanding MIPS (QoS Guaranteed) |
+| Cloudlet `length_mi` | Beban CPU nyata sebanyak `length_mi` × iterasi terkalibrasi |
+| `bindCloudletToVm` | Task dieksekusi berurutan di Pod VM sesuai jadwal (space-shared) |
+| Makespan, DoI, utilisasi, biaya | Diukur dari timestamp nyata tiap task, rumus identik dengan `Hybrid.java` |
+
+Alurnya: `Hybrid.java` menulis jadwal ke `Results/schedules/<N>_<GA|ACO>.csv` → `k8s/run_real.py` mengkalibrasi kecepatan CPU (beberapa Pod serentak, agar efek hyperthreading/turbo ikut terukur), membuat 10 Pod VM, memulai semuanya serentak (barrier berbasis jam Pod), lalu mengumpulkan timestamp tiap task. Waktu nyata diperkecil dengan faktor `--scale` (default 1/100) lalu dikembalikan ke skala CloudSim agar bisa dibandingkan langsung.
+
+### Menjalankan
+```bash
+# 1. Cluster k3s dan image worker
+sudo systemctl start k3s
+sudo install -m 600 -o $USER /etc/rancher/k3s/k3s.yaml ~/.kube/k3s.yaml
+export KUBECONFIG=~/.kube/k3s.yaml
+docker build -t hybrid-worker:4 k8s/
+docker save hybrid-worker:4 | sudo k3s ctr images import -
+
+# 2. Bangkitkan jadwal (sekaligus hasil CloudSim pembanding)
+mvn -q clean compile exec:java
+
+# 3. Eksekusi nyata: semua dataset, atau sebagian (mis. 100 500)
+python3 k8s/run_real.py
+python3 k8s/run_real.py 100 500 --scale 100 --cpu-budget 3
+```
+Hasil: `Results/hasil_real_k8s.csv` (makespan nyata, makespan skala CloudSim, deviasi % terhadap CloudSim, DoI, utilisasi, biaya).
+
+### Hasil Eksekusi Nyata (k3s, scale 1/100, 1 kali run)
+
+Makespan dikembalikan ke skala CloudSim (waktu nyata × 100). Deviasi = selisih terhadap makespan CloudSim pada jadwal yang sama.
+
+| N Tasks | Makespan GA | Makespan ACO | Lebih Cepat | Deviasi GA | Deviasi ACO | DoI GA | DoI ACO | Util GA (%) | Util ACO (%) |
+|:-------:|:-----------:|:------------:|:-----------:|:----------:|:-----------:|:------:|:-------:|:-----------:|:------------:|
+| **100** | 969,9 s | **947,3 s** | ACO | +20,2% | +25,5% | 0,661 | 0,234 | 84,2% | 90,2% |
+| **200** | **2.249,9 s** | 2.310,0 s | GA | +20,7% | +31,0% | 0,510 | 0,236 | 86,7% | 89,8% |
+| **300** | 3.821,7 s | **3.697,4 s** | ACO | +31,2% | +33,3% | 0,341 | 0,172 | 86,7% | 90,9% |
+| **400** | **4.408,6 s** | 4.519,3 s | GA | +27,4% | +34,9% | 0,222 | 0,223 | 91,7% | 88,7% |
+| **500** | **5.124,0 s** | 5.178,5 s | GA | +23,9% | +31,3% | 0,165 | 0,222 | 91,9% | 93,2% |
+| **600** | 7.590,7 s | **7.243,3 s** | ACO | +25,7% | +23,0% | 0,277 | 0,091 | 90,7% | 95,8% |
+| **700** | 7.982,6 s | **7.690,8 s** | ACO | +26,9% | +27,4% | 0,216 | 0,230 | 90,8% | 92,5% |
+| **800** | 8.722,3 s | **8.554,0 s** | ACO | +24,1% | +25,2% | 0,167 | 0,244 | 90,8% | 94,6% |
+| **900** | 11.508,1 s | **10.822,7 s** | ACO | +29,6% | +26,1% | 0,339 | 0,140 | 89,2% | 93,5% |
+| **1000** | **12.659,7 s** | 13.021,8 s | GA | +23,2% | +30,5% | 0,297 | 0,328 | 91,1% | 90,5% |
+
+### Batasan
+- Cluster satu node di satu mesin fisik; heterogenitas VM ditiru lewat CPU limit (CFS quota), bukan hardware berbeda.
+- kind di atas Docker Desktop tidak disarankan: container bertingkat di dalam VM membuat etcd timeout dan image gagal di-unpack.
+- Matikan aplikasi berat (termasuk Docker Desktop setelah image di-import) selama run agar tidak mengganggu pengukuran.
+- `--cpu-budget` sebaiknya ≤ jumlah core **fisik** dikurangi 1 (untuk control-plane). Jika melebihi, VM saling berebut core dan deviasi membesar.
+- Overhead nyata (CFS throttling, noisy neighbor antar Pod, jitter OS) membuat makespan nyata lebih besar dari CloudSim. Selisih inilah yang diukur oleh kolom `Deviasi_pct`.
